@@ -1,6 +1,7 @@
 # 💫 About Me:
-# Hi, I'm Sneha! 👋<br><br>I'm a 2026 Computer Science graduate from **GITAM University**, interested in **Java Development and Full Stack Development**.<br><br> 👩‍💻 About Me<br>-  B.Tech in Computer Science and Engineering.<br>- Interested in building practical applications and solving problems.<br>-  Currently strengthening my Java, DSA and full-stack development skills.<br><br> 🔭 What I'm Working On<br>- **Job Application Tracker** – A full-stack application built using React, Spring Boot and PostgreSQL.<br>- **Java & DSA Practice** – Improving my problem-solving skills through Java programs.<br>- Exploring and building more projects in software development and Deep Learning.
+I'm Sneha, a 2026 Computer Science graduate from **GITAM University**, with an interest in Java Development and Full Stack Development. I enjoy building practical applications, exploring new technologies, and improving my problem-solving skills.
 
+I'm currently strengthening my knowledge of Java, Data Structures and Algorithms, and full-stack development. I've been working on projects such as a **Job Application Tracker**, built using React, Spring Boot, and PostgreSQL, along with Java programming and DSA practice. I'm also interested in exploring software development and Deep Learning through hands-on projects.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sneha-bheemavarapu) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:snehabheemavarapu14@gmail.com) 
