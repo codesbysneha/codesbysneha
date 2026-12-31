@@ -35,10 +35,9 @@ I'm a 2026 Computer Science graduate from **GITAM University**, interested in Ja
 - 📧 [Email](mailto:snehabheemavarapu14@gmail.com)
 - 🐙 [GitHub](https://github.com/codesbysneha)
   
+  
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=codesbysneha&theme=rose_pine&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=codesbysneha&theme=rose_pine&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=codesbysneha&theme=rose_pine&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=codesbysneha&icon=0&color=0)](https://visitcount.itsvg.in)
